@@ -1,0 +1,22 @@
+# Configuración de Base de Datos SIGAS - Archivo de Ejemplo
+# Copiar este archivo como db.properties y configurar con sus credenciales
+
+# Driver JDBC de MySQL
+db.driver=com.mysql.cj.jdbc.Driver
+
+# URL de conexión a la base de datos
+# Formato: jdbc:mysql://[host]:[puerto]/[nombre_bd]?parametros
+db.url=jdbc:mysql://localhost:3306/sigas_db?useSSL=false&serverTimezone=America/Bogota&allowPublicKeyRetrieval=true
+
+# Credenciales de acceso
+db.username=root
+db.password=
+
+# Tamaño del pool de conexiones
+db.pool.size=10
+
+# NOTAS:
+# 1. Asegúrese de que MySQL esté ejecutándose en el puerto 3306
+# 2. Cambie 'root' y la contraseña por sus credenciales
+# 3. Ajuste la zona horaria según su ubicación
+# 4. Para producción, considere usar SSL (useSSL=true)
